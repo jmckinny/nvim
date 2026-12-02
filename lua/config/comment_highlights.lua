@@ -1,6 +1,6 @@
 local M = {}
 
-local enabled_comment_highlights = false
+local enabled_comment_highlights = true
 local comment_groups = { "@comment", "@lsp.type.comment", "@lsp.type.comment.doc" }
 local highlight_colorscheme = { fg = "#fd971f", bold = true, italic = false }
 local highlight_color = tonumber("fd971f", 16)
